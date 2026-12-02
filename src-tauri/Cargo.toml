@@ -1,6 +1,6 @@
 [package]
 name = "locale-drive"
-version = "2.1.0"
+version = "2.1.1"
 description = "Share and transfer files across your local network"
 authors = ["github.com/lullaby6"]
 license = "MIT"
