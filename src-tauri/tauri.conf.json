@@ -22,7 +22,7 @@
     "targets": ["nsis"],
     "category": "Utility",
     "shortDescription": "Share and transfer files across your local network",
-    "longDescription": "A Google Drive for your LAN: share and transfer files between the devices on your local network.",
+    "longDescription": "Share files between the devices on your local network, straight from the browser of each device.",
     "externalBin": ["binaries/node"],
     "resources": ["server/"],
     "icon": [

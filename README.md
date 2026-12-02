@@ -1,6 +1,6 @@
 # Locale Drive Desktop
 
-The desktop app for [Locale Drive](https://github.com/lullaby6/locale-drive): share and transfer files across your local network, like a "Google Drive" for your LAN, from a Windows app instead of the terminal.
+The desktop app for [Locale Drive](https://github.com/lullaby6/locale-drive): share files between the devices on your local network, straight from the browser, with a Windows app instead of the terminal.
 
 Open the app and it starts the Locale Drive server in the background and opens it in your default browser. Every device on the same Wi-Fi can connect with the QR code or link shown in the page.
 
