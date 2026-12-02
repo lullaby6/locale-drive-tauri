@@ -23,7 +23,7 @@ Get it from the [Locale Drive releases](https://github.com/lullaby6/locale-drive
 - Requires **Windows 10 or 11**.
 - The first time it opens, Windows Firewall asks whether `node` may use the network: allow it on **private networks**, or other devices won't be able to connect.
 
-Files are stored in `Documents\Locale Drive`.
+By default it shares `Documents\Locale Drive`. To share another folder, use the folder button next to the path in the page (on this computer): the choice is remembered for the next start. If that folder is no longer available (an unplugged USB drive, say), it goes back to `Documents\Locale Drive`.
 
 ## How it works
 

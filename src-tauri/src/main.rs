@@ -35,7 +35,8 @@ struct Server {
     quitting: AtomicBool,
 }
 
-/// Where files are stored: Documents/Locale Drive
+/// The folder shared by default: Documents/Locale Drive. A folder picked in the app (saved by
+/// the server in ~/.locale-drive/config.json) takes its place on the next start
 fn storage_dir(app: &AppHandle) -> tauri::Result<std::path::PathBuf> {
     Ok(app.path().document_dir()?.join("Locale Drive"))
 }
@@ -155,11 +156,18 @@ fn start_server(app: &AppHandle) -> Result<(), Box<dyn std::error::Error>> {
         .resolve("server/src/index.js", BaseDirectory::Resource)?;
     let storage = storage_dir(app)?;
 
+    // --default-storage instead of a path: a path would always win over the folder picked in the
+    // app, so that choice would be lost on every start.
     // --no-open: the app opens the browser itself, once it knows the URL
     let (mut events, child) = app
         .shell()
         .sidecar("node")?
-        .args([plain_path(&entry), plain_path(&storage), "--no-open".into()])
+        .args([
+            plain_path(&entry),
+            "--default-storage".into(),
+            plain_path(&storage),
+            "--no-open".into(),
+        ])
         .spawn()?;
 
     #[cfg(windows)]
